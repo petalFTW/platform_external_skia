@@ -1136,6 +1136,7 @@ gensrcs {
 cc_library_static {
     name: "libskia_skcms",
     host_supported: true,
+    vendor_available: true,
     sdk_version: "current",
     srcs: [
         "modules/skcms/skcms.cc",
